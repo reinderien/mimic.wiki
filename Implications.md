@@ -36,9 +36,10 @@ In contexts sensitive to the above issues, several approaches could be taken:
 
 For code editing in particular:
 
-- [vim-troll-stopper](https://github.com/vim-utils/vim-troll-stopper): vim plugin
+- [vim-troll-stopper](https://github.com/vim-utils/vim-troll-stopper), a vim plugin
 that alerts you by highlighting "troll" Unicode characters in red.
-- [emacs-unicode-troll-stopper](https://github.com/camsaul/emacs-unicode-troll-stopper) Emacs port of `vim-troll-stopper`.
+- [emacs-unicode-troll-stopper](https://github.com/camsaul/emacs-unicode-troll-stopper), an Emacs port of `vim-troll-stopper`.
+- [troll-stopper](https://atom.io/packages/troll-stopper), a package for the [Atom editor](http://atom.io/).
 
 
 ### See also
