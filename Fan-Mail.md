@@ -38,5 +38,30 @@
 
 <nbsp/>
 
+> Bastard. I have enough trouble getting my valid code to ever do anything. -
+*[rokusan](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259073)*
+
+<nbsp/>
+
+> Hello Satan? Did you get the memo about Unicode we sent down?
+*[Twain Device](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259079)*
+
+<nbsp/>
+
+> Thanks, Obama!
+*[amtho](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259103)*
+
+<nbsp/>
+
+> What a fascinating way to get murdered.
+*[Artw](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259106)*
+
+<nbsp/>
+
+> You know that feeling you get in the pit of your stomach when you go over a dip in the road at speed (a guy I know used to call it a 'sweet belly')? I got that feeling when I read this. *shudder*
+*[Mooski](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259242)
+
+<nbsp/>
+
 > When installing with pip, the lights in my house flickered, and I heard a faint cackling. The smell of rotten eggs slowly grew until it was all I could focus on. Then the lights shut off, and I felt heavy breathing on the back of my neck. At some point, I lost consciousness. I woke up the next morning with a decapitated goat head on my desk, and my hard disk had gained bad sectors. -
 *[transfuturist](https://github.com/reinderien/mimic/issues/25)*
