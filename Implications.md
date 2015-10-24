@@ -1,6 +1,4 @@
-# Implications
-
-The mimic user is essentially able to write text that, by value of its appearance, means one thing to the victim seeing it, and quite another thing to the victim's computer. This has several implications.
+The mimic user is essentially able to write text that, by way of its appearance, means one thing to the victim seeing it, and quite another thing to the victim's computer. This has several implications.
 
 ### Scamming / spoofing
 
@@ -18,7 +16,7 @@ In a context where anti-spam software bases detection on matches of common phras
 
 If someone, for either just or malevolent reasons, wants to evade text being meaningfully indexed by a search engine, they could mimic it. Even though the search engine would successfully index it, no usual search terms would subsequently succeed in finding a match.
 
-# Where do we go from here?
+### Where do we go from here?
 
 In contexts sensitive to the above issues, several approaches could be taken:
 
