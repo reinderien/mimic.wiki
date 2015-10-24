@@ -1,1 +1,1 @@
-Welcome to the mimic wiki!
+Refer to pages in the sidebar.
