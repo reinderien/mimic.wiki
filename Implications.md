@@ -24,6 +24,7 @@ In contexts sensitive to the above issues, several approaches could be taken:
 - Again, as mimic is already able to do, attempt to replace such characters with characters that are considered more conventional.
 - Maintain and utilize an index of known popular "truth" terms (e.g. google.com), and warn if a potential homoglyph attack is attempting to spoof such a truth term.
 - As a heavier, more general solution, apply a round-trip render->OCR algorithm to check for discrepancies.
+- Re-evaluate whether it is important to support Unicode in the first place for certain applications, and consider using more restrictive character sets.
 
 For code editing in particular:
 
