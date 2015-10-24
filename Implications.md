@@ -22,7 +22,7 @@ If someone, for either just or malevolent reasons, wants to evade text being mea
 
 ### Evasion of censorship
 
-For (again) just or malevolent reasons, automatic censorship mechanisms such as vulgarity filters could be theoretically circumvented by mimicking text. One could even extend this to attempt to evade automatic keyword censorship from a dictatorship, for instance.
+For (again) just or malevolent reasons, automatic censorship mechanisms such as vulgarity filters could be theoretically circumvented by mimicking text. One could even extend this to attempt to evade automatic keyword censorship from a totalitarian government, for instance.
 
 ### Where do we go from here?
 
