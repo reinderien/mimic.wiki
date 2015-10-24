@@ -24,3 +24,9 @@ In contexts sensitive to the above issues, several approaches could be taken:
 - Again, as mimic is already able to do, attempt to replace such characters with characters that are considered more conventional.
 - Maintain and utilize an index of known popular "truth" terms (e.g. google.com), and warn if a potential homoglyph attack is attempting to spoof such a truth term.
 - As a heavier, more general solution, apply a round-trip render->OCR algorithm to check for discrepancies.
+
+For code editing in particular:
+
+- [vim-troll-stopper](https://github.com/vim-utils/vim-troll-stopper): vim plugin
+that alerts you by highlighting "troll" Unicode characters in red.
+- [emacs-unicode-troll-stopper](https://github.com/camsaul/emacs-unicode-troll-stopper) Emacs port of `vim-troll-stopper`.
