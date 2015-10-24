@@ -63,6 +63,11 @@
 
 <nbsp/>
 
+> The only good to come of this war-crime of a unicode search/replace tool is that it ships with countermeasures. -
+*[mhoye](https://twitter.com/mhoye/status/657659452049506305)*
+
+<nbsp/>
+
 > You know that feeling you get in the pit of your stomach when you go over a dip in the road at speed (a guy I know used to call it a 'sweet belly')? I got that feeling when I read this. *shudder* -
 *[Mooski](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259242)*
 
