@@ -12,4 +12,4 @@ pip install -e .
 
 ### Requirements
 
-Mimic depends (somewhat optionally) on `docutils`, because the `unicodedata` database is required for `explain`. This is installed via `pip` if required, but mimic will still run if you've cloned and don't have it.
+Mimic depends (somewhat optionally) on `docutils`, because the `unicodedata` database is required for `explain`. This is installed automatically via `pip`, but mimic will still run if you've cloned and don't have it.
