@@ -59,7 +59,7 @@
 <nbsp/>
 
 > You know that feeling you get in the pit of your stomach when you go over a dip in the road at speed (a guy I know used to call it a 'sweet belly')? I got that feeling when I read this. *shudder* -
-*[Mooski](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259242)
+*[Mooski](http://www.metafilter.com/154087/Zalgo-text-would-be-kinder#6259242)*
 
 <nbsp/>
 
