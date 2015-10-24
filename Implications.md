@@ -1,5 +1,9 @@
 The mimic user is essentially able to write text that, by way of its appearance, means one thing to the victim seeing it, and quite another thing to the victim's computer. This has several implications.
 
+### Coding pranks
+
+If it wasn't obvious, this can be used to subtly break a coworker's code in ways that may be difficult to debug or even notice.
+
 ### Scamming / spoofing
 
 In situations where text alone identifies a third party - such as an email address or a domain name - an attacker could use a mimicked identifier to be an imposter of that third party.
@@ -15,6 +19,10 @@ In a context where anti-spam software bases detection on matches of common phras
 ### Evasion of indexing
 
 If someone, for either just or malevolent reasons, wants to evade text being meaningfully indexed by a search engine, they could mimic it. Even though the search engine would successfully index it, no usual search terms would subsequently succeed in finding a match.
+
+### Evasion of censorship
+
+For (again) just or malevolent reasons, automatic censorship mechanisms such as vulgarity filters could be theoretically circumvented by mimicking text. One could even extend this to attempt to evade automatic keyword censorship from a dictatorship, for instance.
 
 ### Where do we go from here?
 
