@@ -30,3 +30,12 @@ For code editing in particular:
 - [vim-troll-stopper](https://github.com/vim-utils/vim-troll-stopper): vim plugin
 that alerts you by highlighting "troll" Unicode characters in red.
 - [emacs-unicode-troll-stopper](https://github.com/camsaul/emacs-unicode-troll-stopper) Emacs port of `vim-troll-stopper`.
+
+
+### See also
+
+[Wikipedia: Unicode Equivalence] (https://en.wikipedia.org/wiki/Unicode_equivalence)
+
+[Wikipedia: IDN homograph attack](https://en.wikipedia.org/wiki/IDN_homograph_attack)
+
+[Online homoglyph generator](http://www.irongeek.com/homoglyph-attack-generator.php)
