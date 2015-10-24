@@ -1,7 +1,7 @@
 These examples assume that mimic has been installed as per the instructions
 below. Before installation, invoke via `python -m mimic`.
 
-```
+```bash
 mimic --list           # Show all of the homoglyphs
 mimic --explain=o      # What crazy things can we do with this letter?
 mimic --me-harder 100  # Type some lines in and mess with every single char
