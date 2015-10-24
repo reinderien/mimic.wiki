@@ -15,3 +15,9 @@ There is a special place in hell for anyone doing this. -
 
 This is why we can't have nice things. -
 *[torgoguys](https://news.ycombinator.com/reply?id=10438523&goto=item%3Fid%3D10437619)*
+
+This gave me a small anxiety attack. This is some truly disturbing stuff. -
+*Danny*
+
+I just read through what you're doing here. I'm convinced that you're evil. -
+*Michel*
