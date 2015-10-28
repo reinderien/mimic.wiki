@@ -2,6 +2,8 @@
 
 - [node.js port of Mimic](https://www.npmjs.com/package/homoglyph)
 
+- [olc](http://engineroom.teamwork.com/olc/), similar in spirit to Mimic but for punctuation only
+
 - [vim-troll-stopper](https://github.com/vim-utils/vim-troll-stopper), a vim plugin
 that alerts you by highlighting "troll" Unicode characters in red.
 
