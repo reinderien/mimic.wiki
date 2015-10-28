@@ -1,5 +1,7 @@
 - [Perl port of Mimic](https://metacpan.org/pod/distribution/App-mimic/bin/mimic)
 
+- [node.js port of Mimic](https://www.npmjs.com/package/homoglyph)
+
 - [vim-troll-stopper](https://github.com/vim-utils/vim-troll-stopper), a vim plugin
 that alerts you by highlighting "troll" Unicode characters in red.
 
