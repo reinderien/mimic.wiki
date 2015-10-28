@@ -41,6 +41,11 @@ that alerts you by highlighting "troll" Unicode characters in red.
 - [emacs-unicode-troll-stopper](https://github.com/camsaul/emacs-unicode-troll-stopper), an Emacs port of `vim-troll-stopper`.
 - [troll-stopper](https://atom.io/packages/troll-stopper), a package for the [Atom editor](http://atom.io/).
 
+Some simple grep-foo will highlight bad characters (other than spaces), thanks to [GrumpenKraut](http://forums.theregister.co.uk/post/reply/2676451?):
+
+```
+grep --color -n '[^ -~]'
+```
 
 ### See also
 
