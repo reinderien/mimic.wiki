@@ -1,5 +1,5 @@
 > This is an idea of superlative malice [...] -
-*[Richard Chirgwin](http://www.theregister.co.uk/2015/10/25/ruin_your_codevelopers_life_with_mimic_the_unicode_substitution_tool/)
+*[Richard Chirgwin](http://www.theregister.co.uk/2015/10/25/ruin_your_codevelopers_life_with_mimic_the_unicode_substitution_tool/)*
 
 <nbsp/>
 
