@@ -12,7 +12,7 @@ Options:
   -r, --reverse         reverse operation, clean a mimicked file
 ```
 
-Mimic is much like an old-school *nix command - it operates on pipe I/O, thus does not pay attention to files directly. To input a file, use `cat`; otherwise it will wait for keyboard input. Likewise, to output a file, use `>`; otherwise it will simply print the output to the console.
+Mimic is much like an old-school *nix command - it operates on pipe I/O, thus does not pay attention to files directly. To input a file, use `cat`; otherwise it will wait for keyboard input. Likewise, to output a file, use `>` or `tee`; otherwise it will simply print the output to the console.
 
 ## Examples
 
