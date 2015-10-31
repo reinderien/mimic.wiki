@@ -24,6 +24,10 @@ If someone, for either just or malevolent reasons, wants to evade text being mea
 
 For (again) just or malevolent reasons, automatic censorship mechanisms such as vulgarity filters could be theoretically circumvented by mimicking text. One could even extend this to attempt to evade automatic keyword censorship from a totalitarian government, for instance.
 
+### Steganography
+
+When replacing characters, there are choices: which original character to replace as well as the choice of the new character to substitute. These choices can be leveraged to encode a hidden data stream; in other words, text can look the same as it did before but carry a hidden message. (This is a planned feature of Mimic.)
+
 ### Where do we go from here?
 
 In contexts sensitive to the above issues, several approaches could be taken:
