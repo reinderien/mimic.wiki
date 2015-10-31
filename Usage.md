@@ -1,3 +1,21 @@
+```
+Usage: mim [options]
+
+Options:
+  -h, --help            show this help message and exit
+  -m CHANCE, --me-harder=CHANCE
+                        replacement percent
+  -e CHAR, --explain=CHAR
+                        show a char's homoglyphs
+  -l, --list            show all homoglyphs
+  -c, --check           check input for suspicious chars
+  -r, --reverse         reverse operation, clean a mimicked file
+```
+
+Mimic is much like an old-school *nix command - it operates on pipe I/O, thus does not pay attention to files directly. To input a file, use `cat`; otherwise it will wait for keyboard input. Likewise, to output a file, use `>`; otherwise it will simply print the output to the console.
+
+## Examples
+
 These examples assume that mimic has been installed as per the instructions
 below. Before installation, invoke via `python -m mimic`.
 
