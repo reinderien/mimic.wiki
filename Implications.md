@@ -38,7 +38,7 @@ In contexts sensitive to the above issues, several approaches could be taken:
 - As a heavier, more general solution, apply a round-trip render->OCR algorithm to check for discrepancies.
 - Re-evaluate whether it is important to support Unicode in the first place for certain applications, and consider using more restrictive character sets.
 
-For code editing in particular, there are Unicode safety plugins for editors sprouting up; see [Related Software](https://github.com/reinderien/mimic/wiki/Related-Software).
+For code editing in particular, there are Unicode safety plugins for editors sprouting up; see [Related Software](https://github.com/reinderien/mimic/wiki/Related-Software). It generally helps if you use an IDE with real-time in-editor syntax checking; most modern IDEs for most languages support this.
 
 Some simple grep-fu will highlight bad characters (other than spaces), thanks to [GrumpenKraut](http://forums.theregister.co.uk/forum/1/2015/10/25/ruin_your_codevelopers_life_with_mimic_the_unicode_substitution_tool/#c_2676451):
 
