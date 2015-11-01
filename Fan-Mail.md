@@ -80,3 +80,8 @@
 
 > When installing with pip, the lights in my house flickered, and I heard a faint cackling. The smell of rotten eggs slowly grew until it was all I could focus on. Then the lights shut off, and I felt heavy breathing on the back of my neck. At some point, I lost consciousness. I woke up the next morning with a decapitated goat head on my desk, and my hard disk had gained bad sectors. -
 *[transfuturist](https://github.com/reinderien/mimic/issues/25)*
+
+<nbsp/>
+
+> c'est même du terrorisme d'avoir pensé et pondu quelque chose comme ça! -
+*[Liolfil](http://www.numerama.com/discussions/t/mimic-un-script-pour-troller-avec-lunicode/29261/3)*
