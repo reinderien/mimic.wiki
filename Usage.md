@@ -1,15 +1,20 @@
 ```
-Usage: mimic [options]
+Usage: mimic [-h | -f [-m] [-e] | -r [-d] | -c [-d] | -x | -l]
 
 Options:
   -h, --help            show this help message and exit
+  -f, --forward         mimic input to output (default)
+  -r, --reverse         de-mimic input to output
+  -c, --check           check input for suspicious chars, flag in output
+  -e SOURCE_STEG_FILE, --encode=SOURCE_STEG_FILE
+                        encode this file as a hidden co-stream in output
+  -d DEST_STEG_FILE, --decode=DEST_STEG_FILE
+                        decode a hidden co-stream from input to this file
   -m CHANCE, --me-harder=CHANCE
-                        replacement percent
-  -e CHAR, --explain=CHAR
+                        forward replacement percent, default 1
+  -x EXPLAIN_CHAR, --explain=EXPLAIN_CHAR
                         show a char's homoglyphs
   -l, --list            show all homoglyphs
-  -c, --check           check input for suspicious chars
-  -r, --reverse         reverse operation, clean a mimicked file
 ```
 
 Mimic is much like an old-school *nix command - it operates on pipe I/O, thus does not pay attention to files directly. To input a file, use `cat`; otherwise it will wait for keyboard input. Likewise, to output a file, use `>` or `tee`; otherwise it will simply print the output to the console.
